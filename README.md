@@ -1,135 +1,122 @@
-# 📊 Mutual Fund Overview & Insights
+# 📊 Mutual Fund Analysis Dashboard – Python & Power BI
 
-This mutual fund analysis project focuses on identifying top 30 schemes with high return and low risk using Python, Excel, and Power BI.
-
-🛠️ **Tools Used:** Python (Pandas, Sklearn), Excel, Power BI  
-📁 **Dataset:** More Than 2500 Mutual Fund Schemes (Top 30 Filtered)
+An end-to-end mutual fund analytics project built with **Python, Excel, and Power BI** to identify top-performing mutual fund schemes based on return, risk, and expense ratio, then visualize key investment insights through an interactive dashboard.
 
 ---
 
-## 🧠 Project Goal
+## 🚀 Project Overview
 
-To identify **top-performing, low-risk mutual fund schemes** using data-driven techniques and present insights through a dynamic, professional Power BI dashboard.
+This project analyzes mutual fund data to discover high-performing and low-risk investment opportunities using data analytics and business intelligence tools.
+
+The workflow includes:
+
+- Cleaning and preparing raw mutual fund data
+- Evaluating performance using return and risk indicators
+- Ranking funds using custom scoring logic
+- Building an interactive Power BI dashboard for visual insights
 
 ---
 
-## 🐍 Python-Based Fund Analysis
+## 🎯 Objectives
 
-I started by importing and exploring a dataset of over 2500 mutual fund schemes.  
-🔗 [Python Script](https://github.com/niravtrivedi23/Mutual-Fund-Analysis/commit/851d5bb1928e3c85b1f22495efb141ed287bf943)
+- Analyze mutual fund performance across categories
+- Identify top-performing funds with balanced risk
+- Compare expense ratio against returns
+- Explore SIP and lump sum investment patterns
+- Build a dashboard for quick financial decision-making
 
-### 1. Data Cleaning
+---
+
+## 🛠 Tools & Technologies
+
+- **Python** – Data cleaning and analysis
+- **Pandas** – Data manipulation
+- **Scikit-learn** – Normalization using MinMaxScaler
+- **Excel** – Data formatting and validation
+- **Power BI** – Dashboard creation and storytelling
+
+---
+
+## 📌 Key Analysis Performed
+
+### Data Cleaning
+
 - Removed unnecessary columns
 - Handled missing values
-- Standardized numeric formats (returns, expense ratios)
+- Standardized numeric fields
+- Prepared dataset for analysis
 
-### 2. Data Description & Understanding
-- Statistical summaries using Pandas: mean, median, mode, min, max, std deviation
-- Analyzed fund distributions across return rates, risk levels, and fund age
+### Exploratory Data Analysis
 
-### 3. Data Normalization
-- Used `MinMaxScaler` from `sklearn.preprocessing` to normalize numeric fields
-- Compared returns and expense ratios on a common scale
+- Return distribution analysis
+- Fund category comparisons
+- Expense ratio evaluation
+- Risk-level performance insights
 
-### 4. Fund Scoring & Ranking
-Custom scoring formula based on:
-- High 3-Year Returns  
-- Low Expense Ratio  
-- Moderate Fund Age  
-- Consistent 1-Year Return > 0
+### Fund Ranking
 
-### 5. Final Output – Top 30 Funds
-Extracted the **Top 30 Mutual Funds** with best return-low risk balance  
-🔗 [Top 30 Mutual Funds (Excel)](https://github.com/niravtrivedi23/Mutual-Fund-Analysis/blob/main/top_30_mutual_funds.xlsx)
+Funds were evaluated based on:
 
----
+- 1-Year Return
+- 3-Year Return
+- Expense Ratio
+- Fund Age
+- Overall Risk Profile
 
-## 📈 Power BI Dashboard – Mutual Fund Insights
-
-After processing the data using Python and Excel, I built an **interactive dashboard** in Power BI.  
-🔗 [Power BI Dashboard File (.pbix)](https://github.com/niravtrivedi23/Mutual-Fund-Analysis/blob/main/Mutual%20Fund%20Dashboard.pbix)  
-🔗 [Dashboard Preview Image](https://github.com/niravtrivedi23/Mutual-Fund-Analysis/blob/main/Mutual%20Fund%20Dashboard%20.png)
-
-### 📌 Key Features
-
-#### 📅 Dynamic Filters
-- Filter by Fund Type, Category, Sub-category, AMC Name, Risk Level, Fund Rating
-
-#### 📊 Key Visuals & KPIs
-- 💼 **Total Investment by Fund Type:** AUM across Equity, Debt, Hybrid, etc.  
-- 🔁 **SIP vs Lumpsum Summary Cards:** Monthly SIP trends and minimum lump sum amounts  
-- 🧾 **Expense Ratio Comparison:** By Investment Strategy and Sub-Category  
-- 📈 **3-Year Returns (Donut Chart):** Category-wise long-term returns  
-- 🏆 **Top Performing AMCs:** Average return and AUM  
-- 👤 **Fund Manager AUM Comparison:** Largest fund managers by assets  
-- 🧠 **Insight Cards:** Auto-generated insights with simple explanations
+A scoring model was used to highlight top-performing funds.
 
 ---
 
-## 🔍 Mutual Fund Investment Insights
+## 📈 Dashboard Highlights
 
-| Insight Category | Summary |
-|------------------|---------|
-| 💼 **Investment Trends** | Equity Funds lead with ₹1.35M Cr total size |
-| 👤 **Fund Manager** | Vivek Sharma manages highest AUM: ₹7.3M Cr |
-| 📉 **Cost vs Return** | Index Funds have lowest expense ratio: 0.26% |
-| 🏦 **Best Return (1Y)** | Bank of India Mutual Fund: 14.4% |
-| 🔄 **SIP vs Lumpsum** | Avg. SIP: ₹528.50/month, Lumpsum Min: ₹3.05K |
-| ⏳ **3-Year Returns** | Equity Funds: 37.84%, Hybrid: 14.25% |
+The Power BI dashboard includes:
 
----
-
-## 🖼️ Dashboard Preview
-
-![Mutual Fund Dashboard Preview](https://github.com/niravtrivedi23/Mutual-Fund-Analysis/blob/main/Mutual%20Fund%20Dashboard%20.png)
+- Total investment by fund type
+- SIP vs Lumpsum comparison
+- Expense ratio analysis
+- Category-wise 3-year returns
+- Top-performing asset management companies
+- Fund manager performance comparison
+- Interactive filters for fund exploration
 
 ---
 
-### 🧠 Final Conclusion – See the Power of Investment
+## 📷 Dashboard Preview
 
-Through this project and dashboard, you can clearly see the **power of investing in mutual funds** when guided by data-driven insights.
-
-By analyzing returns, expense ratios, risk levels, and fund manager performance, I’ve shown how even basic financial knowledge, supported by visual tools, can help improve financial decisions.
-
-💡 This dashboard isn't just about numbers—it's about empowering people to make **smarter, low-risk investments** and take control of their financial future.
-Early and informed mutual fund investment leads to **long-term wealth creation**.  
-By combining:
-- Python for filtering,
-- Excel for cleaning,
-- Power BI for storytelling,
-
-I created a tool that helps both beginners and experts make **data-driven, low-risk, high-reward decisions**.
+![Dashboard Preview](./Mutual%20Fund%20Dashboard%20.png)
 
 ---
 
-## 🔧 Tool Summary
+## 📂 Repository Structure
 
-| Tool   | Purpose |
-|--------|---------|
-| Python | Data cleaning, scoring, filtering top 30 funds |
-| Excel  | Formatting, validation, supporting data |
-| Power BI | Interactive dashboard and visual storytelling |
-
----
-
-## 📁 Files in This Repository
-
-| File | Description |
-|------|-------------|
-| [top_30_mutual_funds.xlsx](https://github.com/niravtrivedi23/Mutual-Fund-Analysis/blob/main/top_30_mutual_funds.xlsx) | Final top 30 filtered mutual funds |
-| [Mutual Fund Dashboard.pbix](https://github.com/niravtrivedi23/Mutual-Fund-Analysis/blob/main/Mutual%20Fund%20Dashboard.pbix) | Power BI dashboard |
-| [Mutual Fund Dashboard.png](https://github.com/niravtrivedi23/Mutual-Fund-Analysis/blob/main/Mutual%20Fund%20Dashboard%20.png) | Dashboard image preview |
+```bash
+├── Mutual Fund Dashboard.pbix
+├── Mutual Fund Dashboard.png
+├── top_30_mutual_funds.xlsx
+├── README.md
+```
 
 ---
 
-✅ **Feel free to fork, explore, and contribute!**
+## 💡 Key Insights
 
-### 🙌 Feedback Welcome
+- Equity funds showed strong long-term growth performance
+- Lower expense ratio funds often performed better over time
+- SIP investments provide flexible entry into mutual fund investing
+- Data-driven fund selection helps reduce investment risk
 
-Thank you for exploring my Mutual Fund Analysis project!  
-I’m always open to suggestions, improvements, or collaboration ideas.
+---
 
-📩 Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/trivedi-nirav-a1760424b)  
-📧 Or drop an email: **niravtrivedi069@gmail.com**
+## 🔚 Conclusion
 
-Your feedback helps me grow and build better data-driven solutions. Let’s connect and discuss ideas!
+This project demonstrates how data analytics and dashboarding can be used to evaluate mutual fund performance and support smarter investment decisions.
+
+Using Python for data processing and Power BI for visualization makes it easier to turn raw financial data into actionable insights.
+
+---
+
+## 👤 Author
+
+**Shittu Emmanuel**
+
+If you found this project useful, feel free to explore the repository and connect.
